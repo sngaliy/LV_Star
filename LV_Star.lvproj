@@ -39,6 +39,9 @@
 		<Item Name="save" Type="Folder" URL="../save">
 			<Property Name="NI.DISK" Type="Bool">true</Property>
 		</Item>
+		<Item Name="SubVI" Type="Folder" URL="../SubVI">
+			<Property Name="NI.DISK" Type="Bool">true</Property>
+		</Item>
 		<Item Name="ControlWfm.ctl" Type="VI" URL="../CTL/ControlWfm.ctl"/>
 		<Item Name="LV_Star_main.vi" Type="VI" URL="../LV_Star_main.vi"/>
 		<Item Name="menu.rtm" Type="Document" URL="../menu.rtm"/>
@@ -98,10 +101,6 @@
 				<Item Name="Path To Command Line String.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Path To Command Line String.vi"/>
 				<Item Name="Path to URL.vi" Type="VI" URL="/&lt;vilib&gt;/printing/PathToURL.llb/Path to URL.vi"/>
 				<Item Name="PathToUNIXPathString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/PathToUNIXPathString.vi"/>
-				<Item Name="Read Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (DBL).vi"/>
-				<Item Name="Read Delimited Spreadsheet (I64).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (I64).vi"/>
-				<Item Name="Read Delimited Spreadsheet (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet (string).vi"/>
-				<Item Name="Read Delimited Spreadsheet.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Delimited Spreadsheet.vi"/>
 				<Item Name="Read File+ (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read File+ (string).vi"/>
 				<Item Name="Read Lines From File (with error IO).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Read Lines From File (with error IO).vi"/>
 				<Item Name="Search and Replace Pattern.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Search and Replace Pattern.vi"/>
@@ -113,50 +112,16 @@
 				<Item Name="Three Button Dialog.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Three Button Dialog.vi"/>
 				<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
-				<Item Name="Write Delimited Spreadsheet (DBL).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (DBL).vi"/>
-				<Item Name="Write Delimited Spreadsheet (I64).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (I64).vi"/>
-				<Item Name="Write Delimited Spreadsheet (string).vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet (string).vi"/>
-				<Item Name="Write Delimited Spreadsheet.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Delimited Spreadsheet.vi"/>
-				<Item Name="Write Spreadsheet String.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Write Spreadsheet String.vi"/>
 			</Item>
-			<Item Name="_GlobalStar.vi" Type="VI" URL="../SubVI/_GlobalStar.vi"/>
-			<Item Name="AddGraphToEnd.vi" Type="VI" URL="../SubVI/AddGraphToEnd.vi"/>
-			<Item Name="AddPointToGraph.vi" Type="VI" URL="../SubVI/AddPointToGraph.vi"/>
-			<Item Name="CalcMeasProcess (SubVI).vi" Type="VI" URL="../SubVI/CalcMeasProcess (SubVI).vi"/>
-			<Item Name="CaptureSignal.vi" Type="VI" URL="../SubVI/CaptureSignal.vi"/>
-			<Item Name="CheckUpdate.vi" Type="VI" URL="../SubVI/Git/CheckUpdate.vi"/>
 			<Item Name="ControlView.ctl" Type="VI" URL="../CTL/ControlView.ctl"/>
-			<Item Name="CtrlDisable (SubVI).vi" Type="VI" URL="../SubVI/CtrlDisable (SubVI).vi"/>
-			<Item Name="Dialog_StartStar (SubVI).vi" Type="VI" URL="../SubVI/Dialog_StartStar (SubVI).vi"/>
-			<Item Name="FreqIndDisabled (SubVI).vi" Type="VI" URL="../SubVI/FreqIndDisabled (SubVI).vi"/>
-			<Item Name="GetBlock.vi" Type="VI" URL="../SubVI/PicoScope/GetBlock.vi"/>
-			<Item Name="GetFileVersion (ActiveX).vi" Type="VI" URL="../SubVI/_GetFileVersion/GetFileVersion (ActiveX).vi"/>
-			<Item Name="GetFileVersion.vi" Type="VI" URL="../SubVI/_GetFileVersion/GetFileVersion.vi"/>
-			<Item Name="GetReleases.vi" Type="VI" URL="../SubVI/Git/GetReleases.vi"/>
-			<Item Name="GraphInit (SubVI).vi" Type="VI" URL="../SubVI/GraphInit (SubVI).vi"/>
-			<Item Name="GraphName (SubVI).vi" Type="VI" URL="../SubVI/GraphName (SubVI).vi"/>
-			<Item Name="GraphVisable (SubVI).vi" Type="VI" URL="../SubVI/GraphVisable (SubVI).vi"/>
-			<Item Name="KpToV.vi" Type="VI" URL="../SubVI/KpToV.vi"/>
 			<Item Name="lvanlys.dll" Type="Document" URL="/&lt;resource&gt;/lvanlys.dll"/>
-			<Item Name="min_dt (SubVI).vi" Type="VI" URL="../SubVI/min_dt (SubVI).vi"/>
-			<Item Name="Open.vi" Type="VI" URL="../SubVI/PicoScope/Open.vi"/>
-			<Item Name="PicoErrorHandler.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope.llb/PicoErrorHandler.vi"/>
-			<Item Name="PicoScope5000aAWG.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope5000a.llb/PicoScope5000aAWG.vi"/>
-			<Item Name="PicoScope5000aGetTimebase2.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope5000a.llb/PicoScope5000aGetTimebase2.vi"/>
-			<Item Name="PicoScope5000aPowerSource.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope5000a.llb/PicoScope5000aPowerSource.vi"/>
-			<Item Name="PicoScope5000aUnitInfo.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope5000a.llb/PicoScope5000aUnitInfo.vi"/>
-			<Item Name="PicoScopeAdcToVolts.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope.llb/PicoScopeAdcToVolts.vi"/>
-			<Item Name="PicoScopeVoltsToAdc.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope.llb/PicoScopeVoltsToAdc.vi"/>
-			<Item Name="PicoStatus.vi" Type="VI" URL="../SubVI/PicoScope/PicoScope.llb/PicoStatus.vi"/>
 			<Item Name="PS5000a.dll" Type="Document" URL="PS5000a.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
-			<Item Name="ReadCalibration (SubVI).vi" Type="VI" URL="../SubVI/ReadCalibration (SubVI).vi"/>
-			<Item Name="SelDiap.vi" Type="VI" URL="../SubVI/SelDiap.vi"/>
-			<Item Name="Settings.vi" Type="VI" URL="../SubVI/PicoScope/Settings.vi"/>
-			<Item Name="Status.vi" Type="VI" URL="../SubVI/PicoScope/Status.vi"/>
-			<Item Name="stringToTimeStamp (SubVI).vi" Type="VI" URL="../SubVI/Git/stringToTimeStamp (SubVI).vi"/>
-			<Item Name="ViewOsc (SubVI).vi" Type="VI" URL="../SubVI/ViewOsc (SubVI).vi"/>
+			<Item Name="PS5000a.dll" Type="Document" URL="/../../Program Files (x86)/Pico Technology/PicoScope6/PS5000a.dll"/>
+			<Item Name="ps5000aWrap.dll" Type="Document" URL="ps5000aWrap.dll">
+				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
+			</Item>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="LV_Star" Type="EXE">
@@ -183,7 +148,7 @@
 				<Property Name="Destination[1].path" Type="Path">../builds/NI_AB_PROJECTNAME/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/ico/app_icon.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{21C9E491-906D-40BA-BBD7-09E8F5A018E7}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{BA46611C-65FB-4945-925F-AAF85209B053}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/LV_Star_main.vi</Property>
