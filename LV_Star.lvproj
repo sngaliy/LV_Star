@@ -45,6 +45,8 @@
 		<Item Name="ControlWfm.ctl" Type="VI" URL="../CTL/ControlWfm.ctl"/>
 		<Item Name="LV_Star_main.vi" Type="VI" URL="../LV_Star_main.vi"/>
 		<Item Name="menu.rtm" Type="Document" URL="../menu.rtm"/>
+		<Item Name="PicoClose.llb" Type="VI" URL="../SubVI/PicoScope/PicoClose.llb"/>
+		<Item Name="PicoOpen.llb" Type="VI" URL="../SubVI/PicoScope/PicoOpen.llb"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Application Directory.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Application Directory.vi"/>
