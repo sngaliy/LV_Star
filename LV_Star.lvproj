@@ -148,6 +148,7 @@
 				<Property Name="Bld_previewCacheID" Type="Str">{07314DAD-2541-4095-8D48-F8E7ABAB77CC}</Property>
 				<Property Name="Bld_version.build" Type="Int">1</Property>
 				<Property Name="Bld_version.minor" Type="Int">1</Property>
+				<Property Name="Bld_version.patch" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">LV_Star.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/NI_AB_PROJECTNAME/LV_Star.exe</Property>
 				<Property Name="Destination[0].preserveHierarchy" Type="Bool">true</Property>
@@ -156,7 +157,7 @@
 				<Property Name="Destination[1].path" Type="Path">../builds/NI_AB_PROJECTNAME/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/My Computer/ico/app_icon.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{3EDFDF07-F665-4AB8-98CE-2A04C30689CB}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{AB9A8A67-5FA9-45A5-8C57-4123D0B2B165}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/LV_Star_main.vi</Property>
